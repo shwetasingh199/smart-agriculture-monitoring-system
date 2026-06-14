@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+plotly
+sqlite-utils
+sqlalchemy
+python-dotenv

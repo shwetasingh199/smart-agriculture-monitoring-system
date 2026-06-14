@@ -1,0 +1,1 @@
+2026-06-12 16:06:33,338 - INFO - Data Inserted: {'Timestamp': datetime.datetime(2026, 6, 12, 16, 6, 33, 307599), 'Soil Moisture': 67, 'Temperature': 30, 'Humidity': 32, 'Light': 851, 'Water Level': 80, 'Pump': 'OFF'}
